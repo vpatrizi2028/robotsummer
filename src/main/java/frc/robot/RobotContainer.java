@@ -15,6 +15,7 @@ import org.wpilib.driverstation.XboxController;
 import org.wpilib.command2.Command;
 import org.wpilib.command2.Commands;
 import org.wpilib.command2.button.CommandXboxController;
+import frc.robot.subsystems.hopper.Hopper;
 import org.wpilib.command2.sysid.SysIdRoutine;
 import frc.robot.commands.DriveCommands;
 import frc.robot.generated.TunerConstants;
@@ -35,6 +36,8 @@ import org.littletonrobotics.junction.networktables.LoggedDashboardChooser;
 public class RobotContainer {
   // Subsystems
   private final Drive drive;
+  private final Hopper hopper;
+  
 
   // Controller
   private final CommandXboxController controller = new CommandXboxController(0);
